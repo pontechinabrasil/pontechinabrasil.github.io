@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="about.title">Sobre | Ponte China–Brasil</title>
+<meta name="description" data-i18n="about.meta" content="Formação e experiência por trás da Ponte China–Brasil: USP, Unicamp, Universidade de Hubei e trabalho com empresas chinesas.">
+<meta name="theme-color" content="#0a1d3a">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt=""><span data-i18n="brand">Ponte China–Brasil</span></a>
+    <nav>
+      <a href="index.html#servicos" data-i18n="nav.services">Serviços</a>
+      <a href="about.html" aria-current="page" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Idioma / 语言 / Language">
+      <button type="button" data-lang="pt" lang="pt-BR" aria-label="Português">PT</button>
+      <button type="button" data-lang="zh" lang="zh-CN">中文</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="band">
+  <div class="wrap about">
+    <div class="portrait"><img src="assets/photo.jpg" width="800" height="1000" alt="Jully de Jesus"></div>
+    <div>
+      <h1>Jully de Jesus</h1>
+      <h2 data-i18n="about.edu">Formação</h2>
+      <ul class="cv">
+        <li><strong data-i18n="edu1.t">Universidade de São Paulo (USP)</strong><span data-i18n="edu1.d">Mestrado em Ciências Farmacêuticas</span></li>
+        <li><strong data-i18n="edu2.t">Universidade Estadual de Campinas (Unicamp)</strong><span data-i18n="edu2.d">Bacharelado em Ciências Biológicas</span></li>
+        <li><strong data-i18n="edu3.t">Universidade de Hubei, China</strong><span data-i18n="edu3.d">Programa de Língua e Cultura Chinesa</span></li>
+      </ul>
+      <h2 data-i18n="about.exp">Experiência com</h2>
+      <ul class="firms"><li data-i18n="f1">BYD</li><li data-i18n="f2">Yuchai</li><li data-i18n="f3">Keeta</li><li data-i18n="f4">OPPO</li><li data-i18n="f5">CRRC</li><li class="more" data-i18n="about.more">e outras empresas</li></ul>
+      <h2 data-i18n="about.langs">Idiomas de atendimento</h2>
+      <p class="sub" data-i18n="about.langlist">Português, chinês (mandarim), inglês e espanhol</p>
+      <p class="base"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="about.base">Baseada em São Paulo, Brasil</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="light band">
+  <div class="wrap">
+    <h2 data-i18n="quotes.title">Avaliações</h2>
+    <div class="quotes">
+      <figure>
+        <blockquote data-i18n="q1.t">Jully me ajudou a construir e a fazer crescer o meu negócio desde o início. Ela atuou como intérprete em reuniões importantes, ajudou com contratações e pesquisa de mercado e me apoiou diante dos inúmeros obstáculos de abrir uma empresa no Brasil.</blockquote>
+        <figcaption><strong>Lumi</strong><span data-i18n="q1.r">Fundador de uma start-up de e-commerce</span></figcaption>
+      </figure>
+      <figure>
+        <blockquote data-i18n="q2.t">Jully tem sido fundamental para o nosso sucesso e crescimento no Brasil. Ela é confiável, responsável e muito competente em tradução e comunicação intercultural. Contamos com ela em visitas a fábricas e feiras, e também na abertura de contas bancárias, no aluguel de imóveis, no registro da empresa e em outros processos.</blockquote>
+        <figcaption><strong data-i18n="q2.n">[Nome]</strong><span>Yuchai</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact band" id="contato">
+  <div class="wrap">
+    <h2 data-i18n="contact.title">Entre em contato</h2>
+    <div class="ways">
+      <div>
+        <h3>WhatsApp</h3>
+        <a class="id" data-show="whatsapp" data-link="whatsapp" href="https://wa.me/5511930311773" target="_blank" rel="noopener">+55 11 93031-1773</a>
+      </div>
+      <div class="wechat">
+        <h3 data-i18n="contact.wechatName">WeChat</h3>
+        <span class="id" data-show="wechat">jullyjully22</span>
+        <button class="copy" type="button" data-copy="wechat"><span data-i18n="contact.copy" aria-live="polite">Copiar ID</span></button>
+      </div>
+      <!-- Hidden if the address in site.js is empty -->
+      <div data-needs="email">
+        <h3 data-i18n="contact.emailName">E-mail</h3>
+        <a class="id" data-show="email" data-link="email" href="mailto:jullyane999@gmail.com">jullyane999@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Ponte China–Brasil | <span lang="zh-CN">中巴桥国际咨询</span></p>
+    <p data-i18n="footer.note">A aprovação de vistos, registros e documentos depende das autoridades competentes.</p>
+  </div>
+</footer>
+<script src="translations.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
