@@ -2,7 +2,7 @@
 const CONTACT = {
   whatsapp: "+55 11 93031-1773",
   wechat: "jullyjully22",
-  email: "jullyane999@gmail.com"   // leave as "" to hide email on the site
+  email: "pontechinabr.contato@gmail.com"   // leave as "" to hide email on the site
 };
 // ----------------------------
 
